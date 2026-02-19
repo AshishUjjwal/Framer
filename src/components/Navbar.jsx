@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 const Navbar = () => {
     const [isScrolled, setIsScrolled] = useState(false);
@@ -26,10 +27,11 @@ const Navbar = () => {
             <div className="container mx-auto px-6 flex items-center justify-between">
                 {/* Logo */}
                 <div className="flex items-center gap-2 cursor-pointer">
-                    <div className="w-8 h-8 bg-black rounded-lg flex items-center justify-center">
+                    {/* <div className="w-8 h-8 bg-black rounded-lg flex items-center justify-center">
                         <div className="w-4 h-4 rounded-full border-2 border-white"></div>
-                    </div>
-                    <span className="font-bold text-xl tracking-tight">Prismo</span>
+                    </div> */}
+                    <img src={logo} alt="Prismo Logo" className="w-18 h-18 object-contain" />
+                    <span className="font-bold text-xl tracking-tight">REVnexperts</span>
                 </div>
 
                 {/* Desktop Navigation */}

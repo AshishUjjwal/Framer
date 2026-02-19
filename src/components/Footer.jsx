@@ -1,5 +1,6 @@
 import React from 'react';
 import { Linkedin, Twitter, Instagram } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 const Footer = () => {
     return (
@@ -9,9 +10,10 @@ const Footer = () => {
                     {/* Brand */}
                     <div className="flex flex-col gap-6 md:w-1/3">
                         <div className="flex items-center gap-2">
-                            <div className="w-8 h-8 bg-black rounded-lg flex items-center justify-center">
+                            {/* <div className="w-8 h-8 bg-black rounded-lg flex items-center justify-center">
                                 <div className="w-4 h-4 rounded-full border-2 border-white"></div>
-                            </div>
+                            </div> */}
+                            <img src={logo} alt="Prismo Logo" className="w-8 h-8 object-contain" />
                             <span className="font-bold text-xl tracking-tight">Prismo</span>
                         </div>
                         <p className="text-secondary font-medium leading-relaxed max-w-xs">
